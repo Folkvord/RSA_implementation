@@ -14,7 +14,7 @@ class rsa:
         phi = (p - 1) * (q - 1)                 # Eulers phi(n)
 
         while not is_coprime(self.__e, phi):    # For as long as e is not coprime with phi(n)   (Very unlikely)
-            self.__e += 2                       # Try new e
+            self.__e += 1                       # Try new e
 
         self.__d = mod_inv(self.__e, phi)       # Modulus inverse to find private exponent
     
