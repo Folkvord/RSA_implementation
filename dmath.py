@@ -1,8 +1,10 @@
 import random
 
 
+# Tests the primality of a number using the Miller-Rabin test
 def miller_rabin_prime(n: int) -> bool:
     
+    # Base cases:
     if n < 2:
         return False
     if n <= 3:
@@ -10,19 +12,23 @@ def miller_rabin_prime(n: int) -> bool:
     if n % 2 == 0:
         return False
 
+    # Set out S and D
     d = n-1
     s = 0
     while d % 2 == 0:
         d //= 2
         s += 1
     
+    # Repeat for 30 iterations
     for _ in range(30):
         a = random.randrange(2, n-2)
         x = pow(a, d, n)
 
+        # First Fermat's test
         if x == 1 or x == n-1:
             continue
 
+        # The next s-1 Fermat's tests
         passed = False
         for _ in range(0, s-1):
             x = pow(x, 2, n)
@@ -60,15 +66,6 @@ def gen_bigass_prime(n: int) -> int:
         is_prime = miller_rabin_prime(x)
         if is_prime:
             return x
-
-
-# Eulers phi-function: returns the amount of numbers from 1 to n that are coprime with n
-def phi(n: int):
-    n_coprime = 0
-    for a in range(2, n):
-        if is_coprime(a, n):
-            n_coprime += 1
-    return n_coprime
 
 
 # Euclidian algorithm for finding the greatest common divisor
