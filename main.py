@@ -1,8 +1,14 @@
 import rsa
 
-# Oracle who encrypts and decrypts messages
+"""
+    This file contains an example use of the implementation.
+    - Written by: Kristoffer Folkvord
+"""
+
+# Oracle that encrypts and decrypts messages; uses 1024-bit keys
 oracle = rsa.rsa(1024)
 
+# Very secret message
 msg = "OOGA BOOGA BONG BONG"
 print(f"\nMessage: {msg}\n")
 

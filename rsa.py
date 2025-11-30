@@ -1,5 +1,10 @@
 from dmath import *
 
+"""
+    This file contains the implementation of the RSA algorithm.
+    - Written by: Kristoffer Folkvord, Sofie Emmelin Weber and Bakr Alani
+"""
+
 class rsa:
 
     __e = 65537 # Public exponent
@@ -7,8 +12,8 @@ class rsa:
     __n = 0     # Modulus
     
     def __init__(self, n_bits: int):
-        p = gen_bigass_prime(n_bits)            #   Two large prime numbers 
-        q = gen_bigass_prime(n_bits)            #
+        p = gen_n_bit_prime(n_bits)             #   Two large prime numbers 
+        q = gen_n_bit_prime(n_bits)             #
 
         self.__n = p * q                        # Craft modulus
         phi = (p - 1) * (q - 1)                 # Eulers phi(n)

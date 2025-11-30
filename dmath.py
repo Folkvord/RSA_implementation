@@ -1,5 +1,9 @@
 import random
 
+"""
+    This file contains all the discrete math functions used in the implementation.
+    - Written by: Kristoffer Folkvord, Sofie Emmelin Weber and Bakr Alani
+"""
 
 # Tests the primality of a number using the Miller-Rabin test
 def miller_rabin_prime(n: int) -> bool:
@@ -43,7 +47,7 @@ def miller_rabin_prime(n: int) -> bool:
 
 
 # Generates a n-bit long prime number
-def gen_bigass_prime(n: int) -> int:
+def gen_n_bit_prime(n: int) -> int:
 
     while True:
         # Generates a random number with n bits
