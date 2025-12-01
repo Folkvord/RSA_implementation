@@ -2,7 +2,6 @@ import random
 
 """
     This file contains all the discrete math functions used in the implementation.
-    - Written by: Kristoffer Folkvord, Sofie Emmelin Weber and Bakr Alani
 """
 
 # Tests the primality of a number using the Miller-Rabin test
@@ -23,8 +22,8 @@ def miller_rabin_prime(n: int) -> bool:
         d //= 2
         s += 1
     
-    # Repeat for 30 iterations
-    for _ in range(30):
+    # Repeat for 20 iterations
+    for _ in range(20):
         a = random.randrange(2, n-2)
         x = pow(a, d, n)
 

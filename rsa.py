@@ -2,7 +2,6 @@ from dmath import *
 
 """
     This file contains the implementation of the RSA algorithm.
-    - Written by: Kristoffer Folkvord, Sofie Emmelin Weber and Bakr Alani
 """
 
 class rsa:

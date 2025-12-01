@@ -2,7 +2,6 @@ import rsa
 
 """
     This file contains an example use of the implementation.
-    - Written by: Kristoffer Folkvord
 """
 
 # Oracle that encrypts and decrypts messages; uses 1024-bit keys
