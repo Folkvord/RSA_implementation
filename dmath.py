@@ -55,15 +55,9 @@ def gen_n_bit_prime(n: int) -> int:
         x |= 1
 
         # Check if x is divisable with the first few primes
-        divisible = False
         for p in [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]:
             if x % p == 0:
-                divisible = True
-                break
-        
-        # If not, generate a new number
-        if divisible:
-            continue
+                continue
     
         # Do the miller-rabin test to determine wether the number is prime
         is_prime = miller_rabin_prime(x)
